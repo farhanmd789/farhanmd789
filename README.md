@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @farhanmd
+- 👋 Hi, I’m @farhan Mohammed
 - 👀 I’m interested in Web-Development
 - 🌱 I’m currently learning new Technologies
 - 💞️ I’m looking to collaborate with anyone of you..
