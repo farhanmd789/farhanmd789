@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @farhan Mohammed
-- 👀 I’m interested in Web-Development
+- 👀 I’m interested in Full Stack Development
 - 🌱 I’m currently learning new Technologies
 - 💞️ I’m looking to collaborate with anyone of you..
 - 📫 How to reach me
