@@ -77,38 +77,7 @@
 
 ---
 
-### 📂 Featured Projects
 
-<!-- Replace these with your actual projects — title, one-line description, and tech stack -->
-
-- **[Project Name 1](https://github.com/farhanmd789/your-repo)** — One-line description of what it does and the problem it solves.
-  `Tech: React, Node.js, MongoDB`
-
-- **[Project Name 2](https://github.com/farhanmd789/your-repo)** — One-line description, e.g., an AI-powered app or chatbot.
-  `Tech: Python, LangChain, OpenAI API`
-
-- **[Project Name 3](https://github.com/farhanmd789/your-repo)** — One-line description.
-  `Tech: Java, Spring Boot, MySQL`
-
-> 💡 *Pin these repos on your GitHub profile so they show up at the top!*
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=farhanmd789&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=farhanmd789&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanmd789&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
 
 ### 🤝 Connect with Me
 
