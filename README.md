@@ -1,18 +1,18 @@
 <h1 align="center">Hi 👋, I'm Farhan Mohammed</h1>
-<h3 align="center">Aspiring Associate Software Engineer | Full Stack Developer</h3>
+<h3 align="center">Aspiring Associate Software Engineer | Full Stack Developer | AI/Gen AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Always+Learning+New+Tech;Open+to+Collaboration+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Exploring+AI+%26+Gen+AI;Always+Learning+New+Tech;Open+to+Collaboration+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently focused on **Full Stack Web Development**
+- 🔭 I'm currently focused on **Full Stack Development & AI/Gen AI**
 - 🌱 Currently learning new and emerging technologies
-- 💞️ Looking to collaborate on open-source and full stack projects
-- 🎯 Actively applying for **Associate Software Engineer** roles
+- 💞️ Looking to collaborate on open-source, full stack, and AI/ML projects
+- 🎯 Actively applying for **Associate Software Engineer** and **AI Engineer** roles
 - 📫 Reach me at **farhanmd789@gmail.com** | 📞 +91 8919439778
 - 😄 Pronouns: He/Him
 
@@ -43,6 +43,18 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
 
+**AI / Machine Learning / Gen AI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
 **Databases**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -61,7 +73,40 @@
 
 **Core CS Fundamentals**
 
-`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` `System Design Basics`
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` `Machine Learning` `Deep Learning` `NLP` `Generative AI` `Prompt Engineering` `LLMs` `System Design Basics`
+
+---
+
+### 📂 Featured Projects
+
+<!-- Replace these with your actual projects — title, one-line description, and tech stack -->
+
+- **[Project Name 1](https://github.com/farhanmd789/your-repo)** — One-line description of what it does and the problem it solves.
+  `Tech: React, Node.js, MongoDB`
+
+- **[Project Name 2](https://github.com/farhanmd789/your-repo)** — One-line description, e.g., an AI-powered app or chatbot.
+  `Tech: Python, LangChain, OpenAI API`
+
+- **[Project Name 3](https://github.com/farhanmd789/your-repo)** — One-line description.
+  `Tech: Java, Spring Boot, MySQL`
+
+> 💡 *Pin these repos on your GitHub profile so they show up at the top!*
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=farhanmd789&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=farhanmd789&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanmd789&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
 ---
 
@@ -82,7 +127,7 @@
   </a>
 </p>
 
-<p align="center"><i>⭐️ Open to Associate Software Engineer opportunities and full stack collaborations!</i></p>
+<p align="center"><i>⭐️ Open to Associate Software Engineer and AI Engineer opportunities, full stack collaborations, and open-source contributions!</i></p>
 
 <!---
 farhanmd789/farhanmd789 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
