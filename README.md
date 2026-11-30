@@ -11,7 +11,7 @@
 
 - 🔭 I'm currently focused on **Full Stack Development & AI/Gen AI**
 - 🌱 Currently learning new and emerging technologies
-- 💞️ Looking to collaborate on open-source, full stack, and AI/ML projects
+- 💞️ Looking to collaborate on open-source, java and  mern full stack, and AI/ML projects
 - 🎯 Actively applying for **Associate Software Engineer** and **AI Engineer** roles
 - 📫 Reach me at **farhanmd789@gmail.com** | 📞 +91 8919439778
 - 😄 Pronouns: He/Him
